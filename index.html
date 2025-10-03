@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Citrus Digitals</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.6;
+      color: #222;
+      background: #fff;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #7ed957, #a8eb12);
+      color: #fff;
+      text-align: center;
+      padding: 6rem 1.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero img {
+      width: 200px;   /* bigger logo */
+      max-width: 90%;
+      margin-bottom: 1rem;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+    }
+    .hero p {
+      font-size: 1.3rem;
+      margin-bottom: 1.5rem;
+    }
+    .hero a {
+      background: #000;
+      color: #7ed957;
+      padding: 0.9rem 1.8rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .hero a:hover {
+      background: #fff;
+      color: #000;
+    }
+
+    /* Navbar */
+    nav {
+      background: #000;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      padding: 1rem;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      background: #7ed957;
+      color: #000;
+    }
+
+    section {
+      padding: 3rem 1.5rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+    section h2 {
+      text-align: center;
+      margin-bottom: 1.5rem;
+      font-size: 1.8rem;
+      color: #7ed957;
+    }
+
+    /* Services */
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: #f9f9f9;
+      padding: 2rem;
+      border-radius: 15px;
+      box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+    }
+    .card h3 {
+      margin-bottom: 0.8rem;
+      color: #333;
+    }
+
+    /* Contact */
+    .contact {
+      background: linear-gradient(135deg, #7ed957, #a8eb12);
+      color: #000;
+      padding: 2rem;
+      border-radius: 12px;
+      text-align: center;
+    }
+    .contact p {
+      margin-bottom: 0.8rem;
+      font-size: 1.1rem;
+    }
+
+    footer {
+      background: #111;
+      color: #aaa;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <div class="hero">
+    <img src="logo.png" alt="Citrus Digitals Logo">
+    <h1>CITRUS DIGITALS</h1>
+    <p>Creative Digital Marketing & Content Solutions</p>
+    <a href="#contact">Work With Us</a>
+  </div>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+      Citrus Digitals is a creative digital agency based in Ethiopia. 
+      We specialize in social media management, content creation, branding, 
+      video editing, graphics, and websites. 
+      We keep our services approachable for small businesses while delivering 
+      professional results with the expertise and resources of top-level digital marketing.
+    </p>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card"><h3>📱 Social Media Management</h3><p>Engaging content, consistent posting, and ad campaigns tailored for your audience.</p></div>
+      <div class="card"><h3>🎥 Content Creation</h3><p>Creative photos, videos, TikToks/Reels, and copywriting designed to attract customers.</p></div>
+      <div class="card"><h3>🎨 Branding & Design</h3><p>Logos, graphics, and identity designs that make your business memorable.</p></div>
+      <div class="card"><h3>💻 Web Solutions</h3><p>Simple, effective websites and landing pages for businesses and campaigns.</p></div>
+      <div class="card"><h3>⚡ Custom Digital Solutions</h3><p>Adaptable services for any unique marketing needs.</p></div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact">
+      <p><strong>Phone:</strong> 0932338081 / 0944189266</p>
+      <p><strong>Email:</strong> citrusdigitals.eth@gmail.com</p>
+      <p>We’re ready to help your business grow 🚀</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Citrus Digitals. All rights reserved.
+  </footer>
+
+</body>
+</html>
